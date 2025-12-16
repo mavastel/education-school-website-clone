@@ -7,13 +7,20 @@ Temiz tasarımı ve düzenli bileşenleriyle öğrenme platformlarının temel i
  
 <hr>
 
-<h2>🚀 Demo</h2>
+<h2>📱 Responsive Demo</h2>
 
-<p>
-🔗 Canlı Demo: https://education-tutorial-website-clone.netlify.app/
-<br>
-📺 GIF / Video: Eklenecek
+<p align="center">
+  <img src="./assets/education-responsive.gif" alt="Responsive View" width="600">
 </p>
+
+<br>
+
+<h2>🌐 Website Demo</h2>
+
+<p align="center">
+  <img src="./assets/education-web.gif" alt="Website View" width="900">
+</p>
+
 
 <hr>
 
